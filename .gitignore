@@ -1,0 +1,17 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset (large files)
+data/
+
+# Model weights
+*.pt
+*.pth
+
+# Training outputs and generated predictions
+outputs/
+
+# Local environment files
+.env
